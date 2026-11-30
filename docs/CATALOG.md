@@ -1,6 +1,6 @@
 # Catalog
 
-341 effects in 21 categories. Every one is a file in
+342 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -479,6 +479,7 @@ slimes, bats, ghosts, frogs.
 | Magnet lith | `critters/magnet-lith` | loop 4.8s | 240×124 | A cyan core orbited by four tethered black stones dashes on a spinning stone thruster, locks them into a lightning rock fist to shatter the floor, then shatters and drops. |
 | Moss puff | `critters/moss-puff` | one-shot 12s | 320×184 | A plush moss ball with glowing florets naps flat in a sunbeam under a yellow bloom, rolls leaving a moss trail, bristles needles, blasts sleep spores, then crumbles dry. |
 | Quicksand mimic | `critters/quicksand-mimic` | one-shot 12s | 320×184 | A shifting golden sand mimic with sapphire eyes fails to hold a crown and splats flat, spins as a sand tornado, slams a giant golden sand-hammer, then collapses to a dune. |
+| Royal wax seal | `critters/royal-wax-seal` | one-shot 12s | 336×196 | A gilded crown stamp on churning molten ruby lava wax licks up a crooked seal, stamp-hops gold crests, meteor-slams crystal spikes, then shatters to gold dust. |
 | Slime | `critters/slime` | loop 1.8s | 112×88 | A glossy slime hops in place: it squashes to wind up, stretches into the jump, rounds out in the air, splats down flinging droplets that creep back, then wobbles and blinks. |
 | Snake | `critters/snake` | loop 2.4s | 136×56 | A snake slithers along the floor, head raised: humps rise and roll back down its patterned body to the tail, dust puffs where it touches down, its forked tongue flicks. |
 | Spore mushroom | `critters/spore-mushroom` | loop 4.8s | 236×136 | A purple mushroom critter with breathing cyan spots sways in idle, squashes to hop with dust, inhales to spray toxic spore smoke and orbs, then topples and withers grey-white. |
