@@ -1,6 +1,6 @@
 # Catalog
 
-341 effects in 21 categories. Every one is a file in
+342 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -466,6 +466,7 @@ slimes, bats, ghosts, frogs.
 | Bat | `critters/bat` | loop 2.4s | 112×80 | A bat flaps in four snappy wing frames along a figure-eight, its body lifting on each downbeat, moonlight on its wing bones, red eyes glowing and glinting. |
 | Bird | `critters/bird` | loop 2.4s | 112×80 | A songbird flies in place: bursts of wingbeats that lift its body on each downstroke, a glide on spread wings, its tail fanning, a loose feather drifting away. |
 | Butterfly | `critters/butterfly` | loop 3.2s | 128×88 | An iridescent butterfly wanders a loop in bursts of quick wingbeats and open-winged glides, its veined, spotted wings shedding a twinkling trail of glowing dust. |
+| Dimensional zipper | `critters/dimensional-zipper` | one-shot 12s | 364×192 | A floating brass zipper with green void eyes pinches its purple hand, wave-swims leaving gold dashes, unleashes 360-deg fangs & space shatter, jams, and snaps to a white line. |
 | Echo resonance bell | `critters/echo-resonance-bell` | one-shot 12s | 320×184 | A bronze-and-jade rune bell sways its cyan clapper with ripples, rings 3D notes, jet-dashes plowing air dents, unleashes 360-deg sonic blades & shock bursts, then shatters. |
 | Eyeball | `critters/eyeball` | loop 3.2s | 96×108 | A bloodshot eyeball floats in its fleshy lids: its glowing iris snaps from one look to the next, it blinks, and its nerve sways behind it as it bobs. |
 | Fish school | `critters/fish-school` | loop 4.8s | 136×80 | A school of fish holds station in two depth rows: bodies wag into swinging tails, one darts ahead now and then, bubbles rise and caustic light ripples over them. |
