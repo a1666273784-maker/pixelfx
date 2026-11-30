@@ -1,6 +1,6 @@
 # Catalog
 
-339 effects in 21 categories. Every one is a file in
+340 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -458,6 +458,7 @@ slimes, bats, ghosts, frogs.
 
 | effect | id | | size | what it does |
 |---|---|---|---|---|
+| Alchemy flask | `critters/alchemy-flask` | one-shot 12s | 364×192 | Runaway alchemy flask: levitates sloshing emerald-gold brew, pops cork to spit skull bubbles into starlight, hops leaving sizzling acid, sprays toxic laser, shatters. |
 | Abyssal angler fry | `critters/angler-fry` | one-shot 12s | 336×180 | A translucent shadow angler fry swings a huge cyan lantern, chases it in circles getting zapped, swims leaving deep-sea bubbles, flings a thunder orb, and melts into ink. |
 | Anxious pocketwatch | `critters/anxious-pocketwatch` | one-shot 12s | 320×184 | A brass-geared blue-dial pocketwatch ticks, panics with bells and steam, unicycle-rolls stamping gold gears, fires time-stopping hands, and snaps in blue light. |
 | Astrolabe eye | `critters/astrolabe-eye` | one-shot 7.6s | 296×156 | A sapphire eye in three rotating rune-gold rings snaps into a saucer trailing stardust, locks into a front crosshair firing a solar laser, then petrifies as its rings shatter. |
