@@ -310,6 +310,7 @@ import * as transitions_shatter_wipe from "./transitions/shatter-wipe.js";
 import * as transitions_slash_wipe from "./transitions/slash-wipe.js";
 import * as transitions_star_iris from "./transitions/star-iris.js";
 import * as critters_angler_fry from "./critters/angler-fry.js";
+import * as critters_anxious_pocketwatch from "./critters/anxious-pocketwatch.js";
 import * as critters_astrolabe_eye from "./critters/astrolabe-eye.js";
 import * as critters_aurora_moth from "./critters/aurora-moth.js";
 import * as critters_bat from "./critters/bat.js";
@@ -650,6 +651,7 @@ export const effects = {
   "transitions/slash-wipe": transitions_slash_wipe,
   "transitions/star-iris": transitions_star_iris,
   "critters/angler-fry": critters_angler_fry,
+  "critters/anxious-pocketwatch": critters_anxious_pocketwatch,
   "critters/astrolabe-eye": critters_astrolabe_eye,
   "critters/aurora-moth": critters_aurora_moth,
   "critters/bat": critters_bat,
