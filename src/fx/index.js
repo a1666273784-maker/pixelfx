@@ -316,6 +316,7 @@ import * as critters_aurora_moth from "./critters/aurora-moth.js";
 import * as critters_bat from "./critters/bat.js";
 import * as critters_bird from "./critters/bird.js";
 import * as critters_butterfly from "./critters/butterfly.js";
+import * as critters_echo_resonance_bell from "./critters/echo-resonance-bell.js";
 import * as critters_eyeball from "./critters/eyeball.js";
 import * as critters_fish_school from "./critters/fish-school.js";
 import * as critters_flying_skull from "./critters/flying-skull.js";
@@ -658,6 +659,7 @@ export const effects = {
   "critters/bat": critters_bat,
   "critters/bird": critters_bird,
   "critters/butterfly": critters_butterfly,
+  "critters/echo-resonance-bell": critters_echo_resonance_bell,
   "critters/eyeball": critters_eyeball,
   "critters/fish-school": critters_fish_school,
   "critters/flying-skull": critters_flying_skull,
