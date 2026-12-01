@@ -1,6 +1,6 @@
 # Catalog
 
-344 effects in 21 categories. Every one is a file in
+346 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -487,6 +487,7 @@ slimes, bats, ghosts, frogs.
 | Spore mushroom | `critters/spore-mushroom` | loop 4.8s | 236×136 | A purple mushroom critter with breathing cyan spots sways in idle, squashes to hop with dust, inhales to spray toxic spore smoke and orbs, then topples and withers grey-white. |
 | Starlight slime | `critters/starlight-slime` | loop 2.4s | 160×124 | A translucent water-drop slime holding a swirling purple-blue nebula and two glowing bean eyes squashes down, leaps high, and splats in a ring of colorful stardust splash. |
 | Starry frog | `critters/starry-frog` | one-shot 12s | 340×184 | A plump cosmic-jelly toad drools over its swirling belly nebula, snaps a golden mote, hops leaving starry ripples, blasts a meteor torrent, and bursts into fireworks. |
+| Storm plump tit | `critters/storm-plump-tit` | one-shot 12s | 368×204 | A fluffy cyan-white yarn-ball bird flaps tiny wings with sparking ahoge, 2x-puffs and sneezes lightning, belly-bounces, blasts a crackling lightning ball, then puffs away cleanly. |
 | Sundial gear spirit | `critters/sundial-gear-spirit` | one-shot 12s | 320×184 | Three engraved gold armillary rings orbit a dusty nebula, reverse with golden afterimages, roll stamping Roman dials, focus a miniature sun starburst, then fracture and shatter. |
 | Thundercloud puff | `critters/thundercloud-puff` | one-shot 7.2s | 224×148 | A white cloud puff blinks yellow bean eyes, glides on static sparks leaving mist, swells into a dark-purple thunderhead to cleave a golden Z-bolt, then deflates in smoke. |
 | Twin reverse hourglass | `critters/twin-reverse-hourglass` | one-shot 12s | 364×192 | Two glass-free crystal cones linked by an upward gold-violet sand helix chime on cutoff, slingshot-skim leaving dry sand drifts, unleash a blade storm, shatter, and blow away. |
