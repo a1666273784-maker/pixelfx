@@ -1,6 +1,6 @@
 # Catalog
 
-344 effects in 21 categories. Every one is a file in
+346 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -488,6 +488,7 @@ slimes, bats, ghosts, frogs.
 | Starlight slime | `critters/starlight-slime` | loop 2.4s | 160×124 | A translucent water-drop slime holding a swirling purple-blue nebula and two glowing bean eyes squashes down, leaps high, and splats in a ring of colorful stardust splash. |
 | Starry frog | `critters/starry-frog` | one-shot 12s | 340×184 | A plump cosmic-jelly toad drools over its swirling belly nebula, snaps a golden mote, hops leaving starry ripples, blasts a meteor torrent, and bursts into fireworks. |
 | Sundial gear spirit | `critters/sundial-gear-spirit` | one-shot 12s | 320×184 | Three engraved gold armillary rings orbit a dusty nebula, reverse with golden afterimages, roll stamping Roman dials, focus a miniature sun starburst, then fracture and shatter. |
+| Thunder pinecone squirrel | `critters/thunder-pinecone-squirrel` | one-shot 12s | 384×196 | A golden squirrel hugging a giant volt-pinecone tail-bats & flash-catches it, circus-rolls leaving a lightning rut, gatling-fires volt shells, stiff-topples, and sparks out. |
 | Thundercloud puff | `critters/thundercloud-puff` | one-shot 7.2s | 224×148 | A white cloud puff blinks yellow bean eyes, glides on static sparks leaving mist, swells into a dark-purple thunderhead to cleave a golden Z-bolt, then deflates in smoke. |
 | Twin reverse hourglass | `critters/twin-reverse-hourglass` | one-shot 12s | 364×192 | Two glass-free crystal cones linked by an upward gold-violet sand helix chime on cutoff, slingshot-skim leaving dry sand drifts, unleash a blade storm, shatter, and blow away. |
 | Void embroidery needle | `critters/void-embroidery-needle` | one-shot 12s | 320×184 | A giant mithril needle with a crimson eye bends to scratch its eye and tie a thread bow, sews glowing X-seams across the floor, weaves a 3D Z-pierce web blast, then snaps in three. |

@@ -339,6 +339,7 @@ import * as critters_spore_mushroom from "./critters/spore-mushroom.js";
 import * as critters_starlight_slime from "./critters/starlight-slime.js";
 import * as critters_starry_frog from "./critters/starry-frog.js";
 import * as critters_sundial_gear_spirit from "./critters/sundial-gear-spirit.js";
+import * as critters_thunder_pinecone_squirrel from "./critters/thunder-pinecone-squirrel.js";
 import * as critters_thundercloud_puff from "./critters/thundercloud-puff.js";
 import * as critters_twin_reverse_hourglass from "./critters/twin-reverse-hourglass.js";
 import * as critters_void_embroidery_needle from "./critters/void-embroidery-needle.js";
@@ -688,6 +689,7 @@ export const effects = {
   "critters/starlight-slime": critters_starlight_slime,
   "critters/starry-frog": critters_starry_frog,
   "critters/sundial-gear-spirit": critters_sundial_gear_spirit,
+  "critters/thunder-pinecone-squirrel": critters_thunder_pinecone_squirrel,
   "critters/thundercloud-puff": critters_thundercloud_puff,
   "critters/twin-reverse-hourglass": critters_twin_reverse_hourglass,
   "critters/void-embroidery-needle": critters_void_embroidery_needle,
