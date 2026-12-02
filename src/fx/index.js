@@ -332,6 +332,7 @@ import * as critters_magnet_lith from "./critters/magnet-lith.js";
 import * as critters_moss_puff from "./critters/moss-puff.js";
 import * as critters_quicksand_mimic from "./critters/quicksand-mimic.js";
 import * as critters_royal_wax_seal from "./critters/royal-wax-seal.js";
+import * as critters_shaved_ice_penguin from "./critters/shaved-ice-penguin.js";
 import * as critters_silhouette_tailor from "./critters/silhouette-tailor.js";
 import * as critters_slime from "./critters/slime.js";
 import * as critters_snake from "./critters/snake.js";
@@ -683,6 +684,7 @@ export const effects = {
   "critters/moss-puff": critters_moss_puff,
   "critters/quicksand-mimic": critters_quicksand_mimic,
   "critters/royal-wax-seal": critters_royal_wax_seal,
+  "critters/shaved-ice-penguin": critters_shaved_ice_penguin,
   "critters/silhouette-tailor": critters_silhouette_tailor,
   "critters/slime": critters_slime,
   "critters/snake": critters_snake,

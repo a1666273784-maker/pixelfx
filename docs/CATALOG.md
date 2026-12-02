@@ -1,6 +1,6 @@
 # Catalog
 
-346 effects in 21 categories. Every one is a file in
+348 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -481,6 +481,7 @@ slimes, bats, ghosts, frogs.
 | Moss puff | `critters/moss-puff` | one-shot 12s | 320×184 | A plush moss ball with glowing florets naps flat in a sunbeam under a yellow bloom, rolls leaving a moss trail, bristles needles, blasts sleep spores, then crumbles dry. |
 | Quicksand mimic | `critters/quicksand-mimic` | one-shot 12s | 320×184 | A shifting golden sand mimic with sapphire eyes fails to hold a crown and splats flat, spins as a sand tornado, slams a giant golden sand-hammer, then collapses to a dune. |
 | Royal wax seal | `critters/royal-wax-seal` | one-shot 12s | 336×196 | A gilded crown stamp on churning molten ruby lava wax licks up a crooked seal, stamp-hops gold crests, meteor-slams crystal spikes, then shatters to gold dust. |
+| Shaved ice penguin | `critters/shaved-ice-penguin` | one-shot 12s | 388×196 | A chubby penguin in a glowing magic ice-cup juggles its cherry, curling-slides with oar flippers, blender-spins a frost shotgun storm, freezes stiff, and shatters to snow mist. |
 | Silhouette tailor | `critters/silhouette-tailor` | one-shot 12s | 364×196 | Inverted gothic scissors with violet eye rings and papercut cloak eat a paper-doll, snip-glide leaving silver dashes, plasma X-slash space shards, then fall into scraps. |
 | Slime | `critters/slime` | loop 1.8s | 112×88 | A glossy slime hops in place: it squashes to wind up, stretches into the jump, rounds out in the air, splats down flinging droplets that creep back, then wobbles and blinks. |
 | Snake | `critters/snake` | loop 2.4s | 136×56 | A snake slithers along the floor, head raised: humps rise and roll back down its patterned body to the tail, dust puffs where it touches down, its forked tongue flicks. |
