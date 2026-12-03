@@ -1,6 +1,6 @@
 # Catalog
 
-350 effects in 21 categories. Every one is a file in
+352 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -482,6 +482,7 @@ slimes, bats, ghosts, frogs.
 | Lava slug | `critters/lava-slug` | one-shot 12s | 308×168 | A drowsy magma slug blows and pops a lava snot-bubble, inchworms forward leaving smoking scorch, swells red to spit arcing fireballs, catches its breath, then cools to ash. |
 | Magnet lith | `critters/magnet-lith` | loop 4.8s | 240×124 | A cyan core orbited by four tethered black stones dashes on a spinning stone thruster, locks them into a lightning rock fist to shatter the floor, then shatters and drops. |
 | Moss puff | `critters/moss-puff` | one-shot 12s | 320×184 | A plush moss ball with glowing florets naps flat in a sunbeam under a yellow bloom, rolls leaving a moss trail, bristles needles, blasts sleep spores, then crumbles dry. |
+| Quicksand hourglass turtle | `critters/quicksand-hourglass-turtle` | one-shot 12s | 384×200 | Sleepy tortoise with a glowing hourglass shell reverses time, sand-treads forward, bites plainly, blasts stasis sandstorms, then turns to blown sand. |
 | Quicksand mimic | `critters/quicksand-mimic` | one-shot 12s | 320×184 | A shifting golden sand mimic with sapphire eyes fails to hold a crown and splats flat, spins as a sand tornado, slams a giant golden sand-hammer, then collapses to a dune. |
 | Royal wax seal | `critters/royal-wax-seal` | one-shot 12s | 336×196 | A gilded crown stamp on churning molten ruby lava wax licks up a crooked seal, stamp-hops gold crests, meteor-slams crystal spikes, then shatters to gold dust. |
 | Shaved ice penguin | `critters/shaved-ice-penguin` | one-shot 12s | 388×196 | A chubby penguin in a glowing magic ice-cup juggles its cherry, curling-slides with oar flippers, blender-spins a frost shotgun storm, freezes stiff, and shatters to snow mist. |
