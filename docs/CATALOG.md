@@ -1,6 +1,6 @@
 # Catalog
 
-354 effects in 21 categories. Every one is a file in
+355 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -468,6 +468,7 @@ slimes, bats, ghosts, frogs.
 | Butterfly | `critters/butterfly` | loop 3.2s | 128×88 | An iridescent butterfly wanders a loop in bursts of quick wingbeats and open-winged glides, its veined, spotted wings shedding a twinkling trail of glowing dust. |
 | Clockwork storm rat | `critters/clockwork-storm-rat` | one-shot 12s | 384×200 | Brass hamster cranks its golden key to spin out, gear-races with orange sparks and magnetic ruts, fires magnet-storm lasers, then snaps and scatters gears. |
 | Cotton storm lamb | `critters/cotton-storm-lamb` | one-shot 12s | 308×166 | Hovering cotton-cloud lamb with lightning horns & mini raincloud hops onto cloud puffs, snores a thunder bubble, cloud-rolls, horn-butts, storms hail & bolts, then poofs. |
+| Cyclops bulb | `critters/cyclops-bulb` | one-shot 12s | 384×200 | Minimalist cyclops bulb: bright glowing eye scan, blackout self-kick, patter walk sparks, direct bump, 2s sweeping scorch beam, and shatter KO. |
 | Dimensional zipper | `critters/dimensional-zipper` | one-shot 12s | 364×192 | A floating brass zipper with green void eyes pinches its purple hand, wave-swims leaving gold dashes, unleashes 360-deg fangs & space shatter, jams, and snaps to a white line. |
 | Echo resonance bell | `critters/echo-resonance-bell` | one-shot 12s | 320×184 | A bronze-and-jade rune bell sways its cyan clapper with ripples, rings 3D notes, jet-dashes plowing air dents, unleashes 360-deg sonic blades & shock bursts, then shatters. |
 | Eyeball | `critters/eyeball` | loop 3.2s | 96×108 | A bloodshot eyeball floats in its fleshy lids: its glowing iris snaps from one look to the next, it blinks, and its nerve sways behind it as it bobs. |
