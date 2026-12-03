@@ -332,6 +332,7 @@ import * as critters_ink_soot from "./critters/ink-soot.js";
 import * as critters_jellyfish from "./critters/jellyfish.js";
 import * as critters_lava_slug from "./critters/lava-slug.js";
 import * as critters_magnet_lith from "./critters/magnet-lith.js";
+import * as critters_magnetic_pangolin from "./critters/magnetic-pangolin.js";
 import * as critters_moss_puff from "./critters/moss-puff.js";
 import * as critters_quicksand_hourglass_turtle from "./critters/quicksand-hourglass-turtle.js";
 import * as critters_quicksand_mimic from "./critters/quicksand-mimic.js";
@@ -688,6 +689,7 @@ export const effects = {
   "critters/jellyfish": critters_jellyfish,
   "critters/lava-slug": critters_lava_slug,
   "critters/magnet-lith": critters_magnet_lith,
+  "critters/magnetic-pangolin": critters_magnetic_pangolin,
   "critters/moss-puff": critters_moss_puff,
   "critters/quicksand-hourglass-turtle": critters_quicksand_hourglass_turtle,
   "critters/quicksand-mimic": critters_quicksand_mimic,
