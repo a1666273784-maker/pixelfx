@@ -328,6 +328,7 @@ import * as critters_frog from "./critters/frog.js";
 import * as critters_frost_snowball from "./critters/frost-snowball.js";
 import * as critters_ghost from "./critters/ghost.js";
 import * as critters_glass_prism_hedgehog from "./critters/glass-prism-hedgehog.js";
+import * as critters_gravity_stone_lump from "./critters/gravity-stone-lump.js";
 import * as critters_ink_soot from "./critters/ink-soot.js";
 import * as critters_jellyfish from "./critters/jellyfish.js";
 import * as critters_lava_slug from "./critters/lava-slug.js";
@@ -685,6 +686,7 @@ export const effects = {
   "critters/frost-snowball": critters_frost_snowball,
   "critters/ghost": critters_ghost,
   "critters/glass-prism-hedgehog": critters_glass_prism_hedgehog,
+  "critters/gravity-stone-lump": critters_gravity_stone_lump,
   "critters/ink-soot": critters_ink_soot,
   "critters/jellyfish": critters_jellyfish,
   "critters/lava-slug": critters_lava_slug,
