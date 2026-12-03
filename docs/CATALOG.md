@@ -1,6 +1,6 @@
 # Catalog
 
-353 effects in 21 categories. Every one is a file in
+354 effects in 21 categories. Every one is a file in
 `src/fx/<category>/<name>.js`; render any of them with `node tools/render.mjs <id> --gif`.
 
 ## moves
@@ -477,6 +477,7 @@ slimes, bats, ghosts, frogs.
 | Frost snowball | `critters/frost-snowball` | loop 10.5s | 288×160 | A goofy snowball beast rolls a mini ball, wobbles and faceplants, gathers frost as it rolls, inhales a blizzard to blast icicles, then freezes into a glass sphere and shatters. |
 | Ghost | `critters/ghost` | loop 2.4s | 96×100 | A sheet ghost bobs over the floor: its scalloped hem ripples and trails its drift, little arms flutter, it glances about and blinks, motes trickle off its hem. |
 | Glass prism hedgehog | `critters/glass-prism-hedgehog` | one-shot 12s | 384×200 | Crystal-spined hedgehog chases its rainbow dot, trots briskly on four paws, shoots a single crystal spike, weaves clean rainbow lasers, and shatters into rising motes. |
+| Gravity stone lump | `critters/gravity-stone-lump` | one-shot 12s | 384×200 | A minimalist grey stone critter with glowing yellow eyes and a blue-violet core floats in panic, rolls forward, headbutts plainly, slams foes with a gravity vortex, and crumbles. |
 | Ink soot | `critters/ink-soot` | loop 2.8s | 176×128 | A fuzzy black soot ball steaming ink smoke opens two big yellow eyes, shudders in fright flinging ink blotches, then huddles down peeking left and right under glowing ? motes. |
 | Jellyfish | `critters/jellyfish` | loop 3.2s | 96×120 | A see-through jellyfish pulses: its bell squeezes to shove it up and relaxes as it sinks, frilled arms and long tentacles trailing, a glow inside, bubbles drifting by. |
 | Lava slug | `critters/lava-slug` | one-shot 12s | 308×168 | A drowsy magma slug blows and pops a lava snot-bubble, inchworms forward leaving smoking scorch, swells red to spit arcing fireballs, catches its breath, then cools to ash. |
