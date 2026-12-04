@@ -350,6 +350,7 @@ import * as critters_storm_plump_tit from "./critters/storm-plump-tit.js";
 import * as critters_sundial_gear_spirit from "./critters/sundial-gear-spirit.js";
 import * as critters_thunder_pinecone_squirrel from "./critters/thunder-pinecone-squirrel.js";
 import * as critters_thundercloud_puff from "./critters/thundercloud-puff.js";
+import * as critters_treasure_chest_mimic from "./critters/treasure-chest-mimic.js";
 import * as critters_twin_reverse_hourglass from "./critters/twin-reverse-hourglass.js";
 import * as critters_void_embroidery_needle from "./critters/void-embroidery-needle.js";
 import * as critters_volt_furball from "./critters/volt-furball.js";
@@ -709,6 +710,7 @@ export const effects = {
   "critters/sundial-gear-spirit": critters_sundial_gear_spirit,
   "critters/thunder-pinecone-squirrel": critters_thunder_pinecone_squirrel,
   "critters/thundercloud-puff": critters_thundercloud_puff,
+  "critters/treasure-chest-mimic": critters_treasure_chest_mimic,
   "critters/twin-reverse-hourglass": critters_twin_reverse_hourglass,
   "critters/void-embroidery-needle": critters_void_embroidery_needle,
   "critters/volt-furball": critters_volt_furball,
