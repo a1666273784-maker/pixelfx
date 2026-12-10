@@ -67,6 +67,7 @@ import * as explosions_firework_burst from "./explosions/firework-burst.js";
 import * as explosions_firework_rocket from "./explosions/firework-rocket.js";
 import * as explosions_grenade from "./explosions/grenade.js";
 import * as explosions_implosion from "./explosions/implosion.js";
+import * as explosions_ink_explosion from "./explosions/ink-explosion.js";
 import * as explosions_nuke from "./explosions/nuke.js";
 import * as explosions_plasma_explosion from "./explosions/plasma-explosion.js";
 import * as explosions_small_explosion from "./explosions/small-explosion.js";
@@ -427,6 +428,7 @@ export const effects = {
   "explosions/firework-rocket": explosions_firework_rocket,
   "explosions/grenade": explosions_grenade,
   "explosions/implosion": explosions_implosion,
+  "explosions/ink-explosion": explosions_ink_explosion,
   "explosions/nuke": explosions_nuke,
   "explosions/plasma-explosion": explosions_plasma_explosion,
   "explosions/small-explosion": explosions_small_explosion,
